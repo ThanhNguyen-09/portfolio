@@ -118,6 +118,10 @@
                     <h3><i class="fab fa-python"></i> Programming / Scripting</h3>
                     <p class="skill-list">Python, Bash</p>
                 </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-brain"></i> Machine Learning</h3>
+                    <p class="skill-list">Scikit-learn, Random Forest, Feature Engineering</p>
+                </div>
             </div>
         </div>
     </section>
@@ -151,20 +155,37 @@
                     </div>
                 </article>
                 <article class="project-card">
-                    <div class="project-icon"><i class="fas fa-file-alt"></i></div>
-                    <h3>Vulnerability Assessment – WordPress</h3>
-                    <p>Analyzed security weaknesses in a WordPress-based website and discovered multiple vulnerabilities including Clickjacking (UI Redressing) and user enumeration via the REST API combined with XML-RPC multicall brute-force attacks. Conducted proof-of-concept (PoC) demonstrations to validate the issues, including a clickjacking phishing page and a Python script leveraging XML-RPC multicall to perform automated credential testing. The project demonstrates how misconfigured HTTP security headers and unrestricted WordPress features can expose administrative accounts to phishing and automated credential attacks.</p>
+                    <div class="project-icon"><i class="fas fa-bug"></i></div>
+                    <h3>DuelistVault – Web Application Security Assessment</h3>
+                    <p>Conducted a black-box penetration test against DuelistVault, a Laravel-based collectible card trading web application, uncovering and chaining five vulnerabilities of High to Critical severity: IDOR on private trade offers, SQL Injection via UNION-based extraction of an internal database, Stored XSS that hijacked a moderator's session to reset the admin password, arbitrary file read via Zip symlink dereferencing, and insecure PHP deserialization (Monolog gadget chain via PHPGGC) leading to remote code execution. Delivered a full report with root-cause analysis, reproduction steps, and remediation recommendations for each finding.</p>
                     <div class="project-tags">
-                        <span>Clickjacking</span>
-                        <span>XML-RPC</span>
-                        <span>WordPress</span>
-                        <span>Vulnerability Report</span>
-                        <span>Python</span>
+                        <span>IDOR</span>
+                        <span>SQL Injection</span>
+                        <span>Stored XSS</span>
+                        <span>Insecure Deserialization</span>
+                        <span>RCE</span>
                         <span>Burp Suite</span>
                     </div>
                     <div class="project-links">
-                        <a href="https://github.com/nguyennt-fpt/Vulnerability_Report_nhathothaiha.net" class="project-link" target="_blank" rel="noopener" aria-label="Vulnerability report and PoC">
-                            <i class="fab fa-github"></i> Vulnerability Report &amp; PoC
+                        <a href="assets/DuelistVault_Security_Assessment.pdf" class="project-link" target="_blank" rel="noopener" aria-label="Full security assessment report">
+                            <i class="fas fa-file-pdf"></i> Full Report (PDF)
+                        </a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3>Behavioral ML for ARP-Spoofing Detection</h3>
+                    <p>Independent research study challenging the standard evaluation methodology for ML-based ARP-spoofing detectors. Built a multi-scenario testbed generating attack traffic from four distinct tools (including a custom low-and-slow attacker) across isolated and busy network contexts, then evaluated a Random Forest classifier under leave-one-tool-out and cross-context protocols instead of the random splits used in prior work. Found that generalization is not uniform but predictable: a tool's detectability transfers across network context exactly when its discriminative feature is intrinsic to the tool rather than reactive to the network. The same mechanism explains why even non-ML, ARP-based relational detectors stay context-dependent, and why only authoritative, DHCP-anchored detection escapes it.</p>
+                    <div class="project-tags">
+                        <span>Machine Learning</span>
+                        <span>Random Forest</span>
+                        <span>Network Security</span>
+                        <span>ARP Spoofing</span>
+                        <span>Python</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/nguyennt-fpt/ARP-SPOOFING-RESEARCH-PAPER/blob/main/exports/arpspoofing.pdf" class="project-link" target="_blank" rel="noopener" aria-label="Research paper PDF">
+                            <i class="fas fa-file-pdf"></i> Research Paper
                         </a>
                     </div>
                 </article>
@@ -185,7 +206,7 @@
                     <p>Hands-on training in AWS cloud fundamentals including EC2, S3, IAM, and cloud infrastructure.</p>
                 </div>
                 <div class="training-item">
-                    <h3><i class="fas fa-user-ninja"></i> CyberJutsu Academy <span class="badge">In progress</span></h3>
+                    <h3><i class="fas fa-user-ninja"></i> CyberJutsu Academy</h3>
                     <p>Practical cybersecurity training covering web security, vulnerability assessment, and security fundamentals, emphasizing analytical thinking and investigative approaches to security problems.</p>
                 </div>
             </div>
