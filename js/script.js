@@ -1,6 +1,6 @@
 /**
  * Information Security Portfolio - Main Script
- * Handles navigation, typing effect, animations, form, and stats.
+ * Handles navigation, typing effect, and animations.
  */
 
 (function () {
@@ -59,61 +59,6 @@
     skillBars.forEach(function (bar) {
         observer.observe(bar);
     });
-
-    // ----- Stats counter
-    const statNumbers = document.querySelectorAll('.stat-number');
-    const statsObserver = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-            if (!entry.isIntersecting) return;
-            const el = entry.target;
-            const target = parseInt(el.getAttribute('data-target'), 10) || 0;
-            let current = 0;
-            const step = target / 40;
-            const timer = setInterval(function () {
-                current += step;
-                if (current >= target) {
-                    el.textContent = target;
-                    clearInterval(timer);
-                } else {
-                    el.textContent = Math.floor(current);
-                }
-            }, 40);
-            statsObserver.unobserve(el);
-        });
-    }, { threshold: 0.3 });
-
-    statNumbers.forEach(function (num) {
-        statsObserver.observe(num);
-    });
-
-    // ----- Contact form
-    const contactForm = document.getElementById('contactForm');
-    const formMessage = document.getElementById('formMessage');
-
-    if (contactForm && formMessage) {
-        contactForm.addEventListener('submit', function (e) {
-            e.preventDefault();
-            formMessage.classList.remove('success', 'error');
-            formMessage.textContent = '';
-
-            const name = (document.getElementById('name') || {}).value;
-            const email = (document.getElementById('email') || {}).value;
-            const message = (document.getElementById('message') || {}).value;
-
-            if (!name || !email || !message) {
-                formMessage.textContent = 'Please fill in all fields.';
-                formMessage.classList.add('error');
-                formMessage.style.display = 'block';
-                return;
-            }
-
-            // Simulate send (replace with real endpoint if needed)
-            formMessage.textContent = 'Thank you! Your message has been sent.';
-            formMessage.classList.add('success');
-            formMessage.style.display = 'block';
-            contactForm.reset();
-        });
-    }
 
     // ----- Current year (footer)
     const yearEl = document.getElementById('currentYear');

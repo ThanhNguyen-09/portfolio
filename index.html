@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Information Assurance Portfolio - FPT University | Blue Team to Red Team Path">
-    <title>Information Assurance Portfolio | Blue Team to Red Team</title>
+    <meta name="description" content="Nguyen Thanh Nguyen - Information Assurance graduate focused on Blue Team and cloud security">
+    <title>Nguyen Thanh Nguyen | Blue Team &amp; Cloud Security</title>
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2322d3ee' d='M16 2L4 6v8c0 8 6 14 12 16 6-2 12-8 12-16V6L16 2z'/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +18,7 @@
         <div class="nav-container">
             <a href="#hero" class="nav-logo">
                 <i class="fas fa-shield-halved"></i>
-                <span>InfoSec</span>
+                <span>Thanh Nguyen</span>
             </a>
             <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
                 <span></span>
@@ -30,7 +30,8 @@
                 <li><a href="#about" class="nav-link">About</a></li>
                 <li><a href="#skills" class="nav-link">Skills</a></li>
                 <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#training" class="nav-link">Training</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
         </div>
@@ -40,8 +41,9 @@
     <section id="hero" class="hero">
         <div class="hero-bg"></div>
         <div class="hero-content">
-            <p class="hero-subtitle">Cybersecurity Student - Information Assurance, FPT University</p>
-            <h1 class="hero-title">BLUE TEAM | DEFENSIVE SECURITY</h1>
+            <p class="hero-subtitle">Information Assurance Graduate, FPT University</p>
+            <h1 class="hero-name">Nguyen Thanh Nguyen</h1>
+            <p class="hero-title">BLUE TEAM | DEFENSIVE SECURITY</p>
             <p class="hero-description">
                 Focused on Linux Security, Cloud Infrastructure, and Threat Detection
             </p>
@@ -51,6 +53,9 @@
                 </a>
                 <a href="#contact" class="btn btn-outline">
                     <i class="fas fa-envelope"></i> Get in Touch
+                </a>
+                <a href="https://github.com/ThanhNguyen-09" class="btn btn-outline" target="_blank" rel="noopener">
+                    <i class="fab fa-github"></i> GitHub
                 </a>
             </div>
         </div>
@@ -70,29 +75,15 @@
             </h2>
             <div class="about-grid">
                 <div class="about-image">
-                    <img src="img/avatar.jpg" alt="Nguyen Thanh Nguyen - Information Assurance student" class="avatar-image">
+                    <img src="img/avatar.jpg" alt="Nguyen Thanh Nguyen" class="avatar-image">
                 </div>
                 <div class="about-content">
                     <p class="about-text">
-                        I am a final-year Information Assurance student at FPT University with a strong interest in infrastructure and system security. I work primarily with Linux systems and AWS cloud environments, focusing on system hardening, network configuration, and building monitoring, alerting, and incident response mechanisms.
+                        I am an Information Assurance graduate from FPT University focused on defensive security. I work with Linux and AWS: hardening systems, monitoring, detecting threats and responding to incidents. During the AWS First Cloud Journey program, I built a serverless application with security scanning in its CI/CD pipeline.
                     </p>
                     <p class="about-text">
-                        In the short term, I aim to gain hands-on experience working with Linux systems and AWS cloud environments, focusing on securing infrastructure through system hardening, monitoring, alerting, and incident response mechanisms. In the long term, I plan to expand my expertise into offensive security areas such as penetration testing and red team operations.
+                        I also understand how attackers work. I completed the Web Penetration Testing course at CyberJutsu Academy, and that offensive background helps me decide what to monitor, how to detect an attack and which weaknesses to fix first. I am looking for a Blue Team role, such as SOC Analyst or Cloud Security.
                     </p>
-                    <div class="about-stats">
-                        <div class="stat-item">
-                            <span class="stat-number" data-target="4">0</span>
-                            <span class="stat-label">Years of Study</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number" data-target="5">0</span>
-                            <span class="stat-label">Core Tools</span>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-number" data-target="2">0</span>
-                            <span class="stat-label">Focus Areas</span>
-                        </div>
-                    </div>
                 </div>
             </div>
         </div>
@@ -107,20 +98,20 @@
             </h2>
             <div class="skills-grid">
                 <div class="skill-category">
-                    <h3><i class="fas fa-server"></i> Systems &amp; Platforms</h3>
-                    <p class="skill-list">Linux, AWS Cloud, Docker, VirtualBox</p>
+                    <h3><i class="fas fa-magnifying-glass-chart"></i> Detection &amp; Response</h3>
+                    <p class="skill-list">Wazuh, Suricata, ModSecurity, log analysis, MITRE ATT&amp;CK</p>
                 </div>
                 <div class="skill-category">
-                    <h3><i class="fas fa-shield-virus"></i> Security Tools</h3>
-                    <p class="skill-list">Burp Suite, Nmap, Wireshark, OWASP ZAP</p>
+                    <h3><i class="fas fa-cloud"></i> Cloud Security</h3>
+                    <p class="skill-list">AWS (IAM, VPC, WAF, GuardDuty), Terraform, Docker</p>
                 </div>
                 <div class="skill-category">
-                    <h3><i class="fab fa-python"></i> Programming / Scripting</h3>
-                    <p class="skill-list">Python, Bash</p>
+                    <h3><i class="fas fa-bug"></i> Offensive Security</h3>
+                    <p class="skill-list">Burp Suite, Nmap, web vulnerability assessment</p>
                 </div>
                 <div class="skill-category">
-                    <h3><i class="fas fa-brain"></i> Machine Learning</h3>
-                    <p class="skill-list">Scikit-learn, Random Forest, Feature Engineering</p>
+                    <h3><i class="fas fa-terminal"></i> Programming &amp; AI</h3>
+                    <p class="skill-list">Python, Bash, Linux, LLM agents</p>
                 </div>
             </div>
         </div>
@@ -135,57 +126,92 @@
             </h2>
             <div class="projects-grid">
                 <article class="project-card">
-                    <div class="project-icon"><i class="fas fa-cloud"></i></div>
-                    <h3>AWS ECS Fargate Microservices Infrastructure</h3>
-                    <p>End-to-end IaC project that provisions a secure, cost-optimized microservices stack on AWS ECS Fargate using Terraform. The architecture includes a private VPC with endpoints (ECR, Secrets Manager, CloudWatch Logs), RDS MySQL, AWS WAF, GuardDuty, VPC Flow Logs, SNS alerts, and no NAT Gateway to reduce attack surface and cost. A CI/CD pipeline (GitHub → CodeBuild → CodePipeline → ECS) automatically builds Docker images, pushes them to ECR, and triggers zero-downtime rolling updates for the ECS service on every code push.</p>
+                    <div class="project-icon"><i class="fas fa-robot"></i></div>
+                    <h3>AI Agent for Intrusion Detection and Response</h3>
+                    <p>A hybrid system where Suricata detects and a local LLM agent reads its alerts and web server logs, then blocks, warns or asks a human. On 147 test requests the agent reached 0.95 recall, against 0.71 for a WAF and 0.32 for IDS rules, with a higher false positive rate (0.10).</p>
                     <div class="project-tags">
-                        <span>AWS</span>
-                        <span>ECS Fargate</span>
-                        <span>Terraform</span>
-                        <span>RDS</span>
-                        <span>WAF</span>
+                        <span>Suricata</span>
+                        <span>LangGraph</span>
+                        <span>Qwen2.5-14B</span>
+                        <span>MITRE ATT&amp;CK</span>
+                        <span>Docker</span>
                     </div>
                     <div class="project-links">
-                        <a href="https://thanhnguyen-09.github.io/labs/1-ecs-fargate-microservices/" class="project-link" target="_blank" rel="noopener" aria-label="Project writeup">
-                            <i class="fas fa-file-alt"></i> Project Writeup
-                        </a>
-                        <a href="https://github.com/ThanhNguyen-09/ecs-fargate-microserviecs.git" class="project-link" target="_blank" rel="noopener" aria-label="Source code">
+                        <a href="https://github.com/ThanhNguyen-09/agent-ids" class="project-link" target="_blank" rel="noopener">
                             <i class="fab fa-github"></i> Source Code
+                        </a>
+                        <a href="https://thanhnguyen-09.github.io/labs/2-agent-ids/" class="project-link" target="_blank" rel="noopener">
+                            <i class="fas fa-file-alt"></i> Project Writeup
                         </a>
                     </div>
                 </article>
                 <article class="project-card">
-                    <div class="project-icon"><i class="fas fa-bug"></i></div>
-                    <h3>DuelistVault – Web Application Security Assessment</h3>
-                    <p>Conducted a black-box penetration test against DuelistVault, a Laravel-based collectible card trading web application, uncovering and chaining five vulnerabilities of High to Critical severity: IDOR on private trade offers, SQL Injection via UNION-based extraction of an internal database, Stored XSS that hijacked a moderator's session to reset the admin password, arbitrary file read via Zip symlink dereferencing, and insecure PHP deserialization (Monolog gadget chain via PHPGGC) leading to remote code execution. Delivered a full report with root-cause analysis, reproduction steps, and remediation recommendations for each finding.</p>
+                    <div class="project-icon"><i class="fas fa-cloud"></i></div>
+                    <h3>Secure Microservices on AWS ECS Fargate</h3>
+                    <p>Terraform deployment with a private VPC and no NAT Gateway, AWS WAF, GuardDuty, VPC Flow Logs and SNS alerts, plus a CI/CD pipeline that builds and rolls out containers on every push.</p>
                     <div class="project-tags">
-                        <span>IDOR</span>
-                        <span>SQL Injection</span>
-                        <span>Stored XSS</span>
-                        <span>Insecure Deserialization</span>
-                        <span>RCE</span>
-                        <span>Burp Suite</span>
+                        <span>AWS</span>
+                        <span>Terraform</span>
+                        <span>ECS Fargate</span>
+                        <span>WAF</span>
+                        <span>GuardDuty</span>
                     </div>
                     <div class="project-links">
-                        <a href="assets/DuelistVault_Security_Assessment.pdf" class="project-link" target="_blank" rel="noopener" aria-label="Full security assessment report">
-                            <i class="fas fa-file-pdf"></i> Full Report (PDF)
+                        <a href="https://github.com/ThanhNguyen-09/ecs-fargate-microserviecs" class="project-link" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i> Source Code
+                        </a>
+                        <a href="https://thanhnguyen-09.github.io/labs/1-ecs-fargate-microservices/" class="project-link" target="_blank" rel="noopener">
+                            <i class="fas fa-file-alt"></i> Project Writeup
                         </a>
                     </div>
                 </article>
                 <article class="project-card">
                     <div class="project-icon"><i class="fas fa-network-wired"></i></div>
                     <h3>Behavioral ML for ARP-Spoofing Detection</h3>
-                    <p>Independent research study challenging the standard evaluation methodology for ML-based ARP-spoofing detectors. Built a multi-scenario testbed generating attack traffic from four distinct tools (including a custom low-and-slow attacker) across isolated and busy network contexts, then evaluated a Random Forest classifier under leave-one-tool-out and cross-context protocols instead of the random splits used in prior work. Found that generalization is not uniform but predictable: a tool's detectability transfers across network context exactly when its discriminative feature is intrinsic to the tool rather than reactive to the network. The same mechanism explains why even non-ML, ARP-based relational detectors stay context-dependent, and why only authoritative, DHCP-anchored detection escapes it.</p>
+                    <p>Research on why ML detectors with near-perfect reported accuracy fail in practice. Built a testbed with four attack tools and two network contexts, and showed that generalization to unseen tools and contexts is predictable from feature stability.</p>
                     <div class="project-tags">
-                        <span>Machine Learning</span>
-                        <span>Random Forest</span>
                         <span>Network Security</span>
                         <span>ARP Spoofing</span>
+                        <span>Random Forest</span>
                         <span>Python</span>
                     </div>
                     <div class="project-links">
-                        <a href="https://github.com/ThanhNguyen-09/ARP-SPOOFING-RESEARCH-PAPER/blob/main/exports/arpspoofing.pdf" class="project-link" target="_blank" rel="noopener" aria-label="Research paper PDF">
+                        <a href="https://github.com/ThanhNguyen-09/ARP-SPOOFING-RESEARCH-PAPER/blob/main/exports/arpspoofing.pdf" class="project-link" target="_blank" rel="noopener">
                             <i class="fas fa-file-pdf"></i> Research Paper
+                        </a>
+                        <a href="https://github.com/ThanhNguyen-09/ARP-SPOOFING-RESEARCH-PAPER" class="project-link" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i> Source Code
+                        </a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-icon"><i class="fas fa-dna"></i></div>
+                    <h3>Capstone: Privacy-Preserving Federated Learning via DNA Encoding</h3>
+                    <p>Protecting the model updates that clients share in federated learning. My role was research and experiments: finding the best-performing configuration and comparing the defense with Gaussian differential privacy on fraud-detection datasets.</p>
+                    <div class="project-tags">
+                        <span>Federated Learning</span>
+                        <span>Differential Privacy</span>
+                        <span>Python</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/mqrhyz/Capstone" class="project-link" target="_blank" rel="noopener">
+                            <i class="fab fa-github"></i> Source Code
+                        </a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-icon"><i class="fas fa-bug"></i></div>
+                    <h3>DuelistVault: Web Application Security Assessment</h3>
+                    <p>Assessed a Laravel card-trading application in a CyberJutsu lab and chained five High and Critical flaws (IDOR, SQL injection, stored XSS, file read via Zip symlink, insecure deserialization) up to remote code execution, with root-cause analysis and fixes.</p>
+                    <div class="project-tags">
+                        <span>Burp Suite</span>
+                        <span>SQL Injection</span>
+                        <span>Stored XSS</span>
+                        <span>RCE</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="assets/DuelistVault_Security_Assessment.pdf" class="project-link" target="_blank" rel="noopener">
+                            <i class="fas fa-file-pdf"></i> Full Report (PDF)
                         </a>
                     </div>
                 </article>
@@ -193,21 +219,48 @@
         </div>
     </section>
 
-    <!-- Training Section -->
-    <section id="training" class="section training">
+    <!-- Experience Section -->
+    <section id="experience" class="section training">
         <div class="container">
             <h2 class="section-title">
-                <i class="fas fa-graduation-cap"></i>
-                Training
+                <i class="fas fa-briefcase"></i>
+                Experience
             </h2>
             <div class="training-grid">
                 <div class="training-item">
                     <h3><i class="fas fa-cloud"></i> AWS First Cloud Journey Program</h3>
-                    <p>Hands-on training in AWS cloud fundamentals including EC2, S3, IAM, and cloud infrastructure.</p>
+                    <p><strong>Participant, Amazon Web Services Vietnam</strong> · Sep 2025 – Dec 2025</p>
+                    <p>Built a serverless application on AWS with security scanning (Semgrep, Trivy), Terraform and centralized monitoring, and completed 12 weeks of hands-on labs.</p>
+                    <div class="project-links">
+                        <a href="https://thanhnguyen-09.github.io/InternshipReport/" class="project-link" target="_blank" rel="noopener">
+                            <i class="fas fa-file-alt"></i> Internship Report
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section training">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-certificate"></i>
+                Certifications
+            </h2>
+            <div class="training-grid">
+                <div class="training-item">
+                    <h3><i class="fas fa-user-ninja"></i> Web Penetration Testing</h3>
+                    <p>CyberJutsu Academy · Course certificate, July 2026</p>
+                    <div class="project-links">
+                        <a href="https://drive.google.com/file/d/1EIXSmthJU-nNPP5SGqeVLSebYyeVZVUa/view" class="project-link" target="_blank" rel="noopener">
+                            <i class="fas fa-certificate"></i> View Certificate
+                        </a>
+                    </div>
                 </div>
                 <div class="training-item">
-                    <h3><i class="fas fa-user-ninja"></i> CyberJutsu Academy</h3>
-                    <p>Practical cybersecurity training covering web security, vulnerability assessment, and security fundamentals, emphasizing analytical thinking and investigative approaches to security problems.</p>
+                    <h3><i class="fas fa-language"></i> IELTS 7.5</h3>
+                    <p>Overall band 7.5</p>
                 </div>
             </div>
         </div>
@@ -222,7 +275,7 @@
             </h2>
             <div class="contact-grid">
                 <div class="contact-info">
-                    <p>Open to internships, Blue Team roles, and security research collaboration.</p>
+                    <p>Open to Cloud Security and Blue Team roles, and security research collaboration.</p>
                     <ul class="contact-list">
                         <li>
                             <i class="fas fa-envelope"></i>
@@ -232,34 +285,20 @@
                             <i class="fas fa-phone"></i>
                             <span>0935 457 152</span>
                         </li>
+                        <li>
+                            <i class="fab fa-github"></i>
+                            <a href="https://github.com/ThanhNguyen-09" target="_blank" rel="noopener">github.com/ThanhNguyen-09</a>
+                        </li>
                     </ul>
                 </div>
-                <form class="contact-form" id="contactForm">
-                    <div class="form-group">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" required placeholder="Your name">
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" required placeholder="your@email.com">
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="4" required placeholder="Your message"></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">
-                        <i class="fas fa-paper-plane"></i> Send Message
-                    </button>
-                </form>
             </div>
-            <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
         </div>
     </section>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; <span id="currentYear"></span> Information Assurance Portfolio. FPT University.</p>
+            <p>&copy; <span id="currentYear"></span> Nguyen Thanh Nguyen.</p>
             <p class="footer-quote">"Security is not a product, but a process." - Bruce Schneier</p>
         </div>
     </footer>
